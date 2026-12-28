@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cloud-links-dpb-95-s1.onrender.com/sitemap.xml
+Sitemap: https://cloud-links-dpb-95-s1.onrender.com/brisbane-removalists/sitemap.xml
