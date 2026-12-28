@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: cloud-links-dpb-95-s1
+    env: static
+    staticPublishPath: public
+    buildCommand: ""
+    pullRequestPreviewsEnabled: false
